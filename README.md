@@ -2,6 +2,10 @@
 
 **LitDesk** (*Literasi & Reference Desk*) adalah plugin layanan akademik generik multi-kampus untuk **SLiMS v9.7.2 "Bulian"** yang menyatukan tiga layanan perpustakaan perguruan tinggi dalam satu plugin: **Reference Desk**, **Konsultasi Riset**, dan **Literasi Informasi** (+ modul **Pengaturan LitDesk**).
 
+[![Tonton video perkenalan LitDesk (2 menit)](.github/media/video-thumbnail.png)](https://youtu.be/iGq1JBqI0lU)
+
+*Klik gambar untuk menonton video perkenalan di YouTube.*
+
 - **Versi:** `1.0.0` (Stabil)
 - **Target:** SLiMS `v9.7.2` "Bulian" · PHP `8.1+` · MariaDB `10.11+` (`STRICT_TRANS_TABLES`) / MySQL `8.0+` · Bootstrap 4 + jQuery `2.1.4` bawaan SLiMS
 - **Antarmuka & Arsitektur:** tampilan Admin selaras penuh dengan shell & tipografi bawaan SLiMS v9.7.2 (`.menuBox`, `.s-table`, `.nav-tabs`, font `'Quicksand'` `10pt`/`18pt` tanpa override), portal OPAC mewarisi font template aktif SLiMS, struktur modular (`bootstrap.php`, `lib/`, `views/`, `assets/css/`, `assets/js/`), paginasi 25/halaman (admin) & 10/halaman (OPAC), kontras warna tema otomatis WCAG 2.1, navigasi keyboard ARIA
@@ -12,6 +16,59 @@
 ---
 
 ## Fitur Utama
+
+Klik gambar untuk melihat ukuran penuh. Semua nama dan angka pada gambar adalah data contoh.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong>Reference Desk — OPAC</strong><br>
+Pemustaka bertanya lewat Asisten Chat otomatis atau mengirim tiket ke pustakawan. Balasannya dapat dipantau di tab <em>Cek Status Tiket</em>.<br><br>
+<a href=".github/media/01-reference-desk-opac.png"><img src=".github/media/01-reference-desk-opac.png" alt="Formulir Buat Tiket ke Pustakawan di portal OPAC, dengan tab Asisten Chat dan Cek Status Tiket" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<strong>Reference Desk — Admin</strong><br>
+Pustakawan membalas tiket, mencatat layanan tatap muka, dan merujuk pertanyaan ke Konsultasi Riset dari satu kotak masuk.<br><br>
+<a href=".github/media/02-reference-desk-admin.png"><img src=".github/media/02-reference-desk-admin.png" alt="Halaman admin Reference Desk berisi ringkasan jumlah tiket dan tabel Kotak Masuk &amp; Buku Log" width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>Konsultasi Riset</strong><br>
+Pendaftar dikelompokkan per topik sesuai kuota, lalu dijadwalkan per gelombang. Logbook sesi dan bahan ajar PDF dikelola di halaman yang sama.<br><br>
+<a href=".github/media/03-konsultasi-riset.png"><img src=".github/media/03-konsultasi-riset.png" alt="Halaman admin Konsultasi Riset berisi antrean pendaftar per topik dan tombol Jadwalkan Gelombang Sesi" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<strong>Literasi Informasi</strong><br>
+Anggota mendaftar kelas, mengisi presensi digital, dan mengunduh bahan ajar dari OPAC. Pustakawan dapat mengirim email pengingat H-1.<br><br>
+<a href=".github/media/04-literasi-informasi.png"><img src=".github/media/04-literasi-informasi.png" alt="Agenda kelas Literasi Informasi di OPAC dengan kuota, tombol Daftar Kegiatan, dan tombol Isi Presensi" width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>Area Anggota</strong><br>
+Anggota melihat riwayat tiket, jadwal konsultasi, dan kelas literasinya dalam satu halaman, lengkap dengan statusnya.<br><br>
+<a href=".github/media/05-area-anggota.png"><img src=".github/media/05-area-anggota.png" alt="Riwayat Layanan Perpustakaan Saya di Area Anggota berisi tiket, konsultasi riset, dan kelas literasi" width="100%"></a>
+</td>
+<td width="50%" valign="top">
+<strong>Rekap Laporan</strong><br>
+Ringkasan bulanan dan tahunan ketiga layanan, siap dicetak atau diekspor ke CSV.<br><br>
+<a href=".github/media/06-rekap-laporan.png"><img src=".github/media/06-rekap-laporan.png" alt="Halaman Rekap Laporan LitDesk berisi ringkasan tiga layanan, tabel bulanan, dan tombol ekspor CSV" width="100%"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong>Pengaturan</strong><br>
+Administrator mengatur profil perpustakaan, warna tema, kuota kelas, daftar Jurusan/Prodi, dan data contoh.<br><br>
+<a href=".github/media/07-pengaturan.png"><img src=".github/media/07-pengaturan.png" alt="Halaman Pengaturan LitDesk berisi profil perpustakaan, jam layanan, dan pilihan warna tema" width="100%"></a>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
+
+---
+
+## Rincian Fitur
 
 1. **Reference Desk (Asisten Chat FAQ Bot + Tiket Anggota + Kode Akses 6 Karakter + Email)**
    - **Asisten Chat Interaktif (Umum):** menjawab pertanyaan berulang secara otomatis; alur percakapan & kategori dapat dikustomisasi pustakawan.
