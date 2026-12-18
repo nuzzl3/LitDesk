@@ -1,0 +1,307 @@
+/**
+ * LitDesk — Stylesheet Admin Selaras Tampilan Dasar SLiMS v9.7.2 (LAP-20261218-07 / 2A)
+ * Mewarisi 100% font-family ('Quicksand', sans-serif) & font-size (10pt / 18pt) bawaan SLiMS.
+ *
+ * Copyright (C) 2026 Kamal Abdul Halim
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+:root {
+    --ld-accent: #0f766e;
+    --ld-accent-dark: #115e59;
+    --ld-accent-soft: #ebf5f4;
+    --ld-accent-border: #99f6e4;
+    --ld-on-accent: #ffffff;
+    --ld-border: #dee2e6;
+    --ld-surface: #ffffff;
+    --ld-bg-subtle: #f7f7f7;
+    --ld-text: #212529;
+    --ld-text-muted: #6c757d;
+}
+
+#litdeskAdminRoot.litdesk-admin-wrap,
+.litdesk-modal {
+    font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+}
+
+#litdeskAdminRoot .litdesk-admin-content {
+    padding: 12px 16px 24px 16px;
+}
+
+#litdeskAdminRoot :focus-visible,
+.litdesk-modal :focus-visible {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+.litdesk-header-actions {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+/* Tabs Standar Bootstrap 4 / SLiMS */
+.litdesk-tabs,
+.litdesk-subtabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    border-bottom: 1px solid var(--ld-border);
+    margin-bottom: 14px;
+    padding: 0;
+}
+.litdesk-tabs__btn,
+.litdesk-subtab-btn {
+    border: 1px solid transparent;
+    border-bottom: none;
+    background: transparent;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: inherit;
+    font-weight: 600;
+    color: #495057;
+    border-radius: 3px 3px 0 0;
+    margin-bottom: -1px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+.litdesk-tabs__btn:hover,
+.litdesk-subtab-btn:hover {
+    border-color: #e9ecef #e9ecef var(--ld-border);
+    color: #0056b3;
+}
+.litdesk-tabs__btn.is-active,
+.litdesk-tabs__btn.active,
+.litdesk-subtab-btn.is-active,
+.litdesk-subtab-btn.active {
+    color: #212529;
+    background: var(--ld-surface);
+    border-color: var(--ld-border) var(--ld-border) var(--ld-surface);
+}
+.litdesk-subpane { display: none; }
+.litdesk-subpane.is-active,
+.litdesk-subpane.active { display: block; }
+
+/* Ringkasan Statistik Ringkas Selaras SLiMS */
+.litdesk-metric-strip {
+    display: flex;
+    flex-wrap: wrap;
+    background: var(--ld-surface);
+    border: 1px solid var(--ld-border);
+    border-radius: 3px;
+    margin-bottom: 14px;
+}
+.litdesk-metric-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-right: 1px solid var(--ld-border);
+    text-decoration: none !important;
+    color: inherit;
+    flex: 1 1 150px;
+}
+.litdesk-metric-item:last-child { border-right: none; }
+a.litdesk-metric-item:hover { background: var(--ld-bg-subtle); color: #0056b3; }
+a.litdesk-metric-item.is-active { background: #e9f2ff; box-shadow: inset 0 -2px 0 #007bff; }
+.litdesk-metric-val { font-size: 1.25em; font-weight: 700; line-height: 1.2; color: var(--ld-text); }
+.litdesk-metric-lbl { color: var(--ld-text-muted); font-weight: 500; }
+.litdesk-metric-dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+.litdesk-dot-red { background: #dc3545; }
+.litdesk-dot-accent { background: #28a745; }
+.litdesk-dot-blue { background: #007bff; }
+.litdesk-dot-amber { background: #ffc107; }
+.litdesk-dot-slate { background: #6c757d; }
+
+/* Kartu & Tabel Standar SLiMS (.s-table table-bordered table-striped) */
+.litdesk-card {
+    background: var(--ld-surface);
+    border: 1px solid var(--ld-border);
+    border-radius: 3px;
+    margin-bottom: 16px;
+}
+.litdesk-card__head,
+.litdesk-card-header {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--ld-border);
+    background: var(--ld-bg-subtle);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.litdesk-card-title {
+    font-family: inherit;
+    font-size: 1.05em;
+    font-weight: 700;
+    color: var(--ld-text);
+    margin: 0;
+}
+.litdesk-card__body,
+.litdesk-card-body { padding: 14px; }
+
+.litdesk-table {
+    margin-bottom: 0;
+    border-collapse: collapse;
+    width: 100%;
+    font-family: inherit;
+    font-size: inherit;
+}
+.litdesk-table thead th {
+    background: #f5f5f5;
+    border: 1px solid var(--ld-border);
+    color: var(--ld-text);
+    font-weight: 700;
+    padding: 8px 10px;
+    white-space: nowrap;
+}
+.litdesk-table tbody td {
+    padding: 8px 10px;
+    vertical-align: middle;
+    border: 1px solid var(--ld-border);
+}
+.litdesk-table tbody tr:nth-child(even) { background-color: #fafafa; }
+.litdesk-table tbody tr:hover { background-color: #f1f5f9; }
+.litdesk-row-urgent { background-color: #fff5f5 !important; }
+.litdesk-row-urgent td:first-child { border-left: 3px solid #dc3545; }
+
+/* Badge / Pill Selaras Bootstrap 4 SLiMS */
+.litdesk-pill {
+    display: inline-block;
+    padding: 0.25em 0.55em;
+    border-radius: 3px;
+    font-size: 85%;
+    font-weight: 600;
+    line-height: 1.25;
+}
+.litdesk-pill--danger, .litdesk-pill-danger { background: #dc3545; color: #ffffff; }
+.litdesk-pill--success, .litdesk-pill-success { background: #28a745; color: #ffffff; }
+.litdesk-pill--info, .litdesk-pill-info { background: #17a2b8; color: #ffffff; }
+.litdesk-pill--warn, .litdesk-pill-warn { background: #ffc107; color: #212529; }
+.litdesk-pill--neutral, .litdesk-pill-neutral { background: #6c757d; color: #ffffff; }
+.litdesk-pill--accent { background: #007bff; color: #ffffff; }
+
+#litdeskAdminRoot code,
+.litdesk-modal code {
+    color: #212529;
+    background: #f1f3f5;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 92%;
+}
+
+/* Tombol & Filter Selaras Tombol Dasar SLiMS */
+.btn-litdesk-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+.btn-litdesk-primary:hover,
+.btn-litdesk-primary:focus {
+    background-color: #0069d9;
+    border-color: #0062cc;
+    color: #ffffff !important;
+}
+.litdesk-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+}
+
+/* Progress Bar Kuota */
+.litdesk-progress {
+    height: 8px;
+    background: #e9ecef;
+    border-radius: 3px;
+    overflow: hidden;
+}
+.litdesk-progress__bar { height: 100%; border-radius: 3px; transition: width 0.25s ease; }
+.litdesk-progress__bar--success { background: #28a745; }
+.litdesk-progress__bar--warn { background: #ffc107; }
+
+/* Empty State & Paginasi */
+.litdesk-empty { text-align: center; padding: 28px 16px; color: var(--ld-text-muted); }
+.litdesk-empty-title { font-size: 1.05em; font-weight: 700; color: var(--ld-text); margin-bottom: 4px; }
+.litdesk-empty-sub { max-width: 480px; margin: 0 auto 12px auto; }
+
+.litdesk-pagination-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 14px;
+    border-top: 1px solid var(--ld-border);
+    background: var(--ld-bg-subtle);
+    color: var(--ld-text-muted);
+}
+
+/* Autocomplete Dropdown */
+.litdesk-ac-wrap { position: relative; }
+.litdesk-ac-menu {
+    position: absolute;
+    left: 0; right: 0; top: 100%;
+    z-index: 1060;
+    background: #ffffff;
+    border: 1px solid var(--ld-border);
+    border-radius: 3px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    max-height: 220px;
+    overflow-y: auto;
+    display: none;
+}
+.litdesk-ac-item {
+    display: block;
+    padding: 7px 10px;
+    border-bottom: 1px solid #f1f3f5;
+    color: var(--ld-text);
+    text-decoration: none !important;
+    cursor: pointer;
+}
+.litdesk-ac-item:hover { background: #f8f9fa; color: #0056b3; }
+
+/* Form Helpers, Details & Pratinjau Warna Tema OPAC */
+.litdesk-form-section-title { font-weight: 700; color: var(--ld-text); margin: 4px 0 10px 0; }
+.litdesk-toggle-extra-btn { background: transparent; border: none; padding: 2px 0; font-weight: 600; color: #007bff; cursor: pointer; }
+.litdesk-toggle-extra-btn:hover { text-decoration: underline; }
+.litdesk-details { border: 1px solid var(--ld-border); border-radius: 3px; padding: 10px 12px; background: var(--ld-bg-subtle); }
+.litdesk-details summary { font-weight: 600; cursor: pointer; }
+.litdesk-details-muted summary { cursor: pointer; color: var(--ld-text-muted); font-weight: 600; }
+
+/* Utilitas Tata Letak */
+.litdesk-gap-sm { gap: 8px; }
+.litdesk-gap-md { gap: 12px; }
+.litdesk-nowrap { white-space: nowrap; }
+.litdesk-preline { white-space: pre-line; }
+.litdesk-col-wide { max-width: 440px; }
+.litdesk-col-mid { max-width: 380px; }
+.litdesk-col-min { min-width: 165px; }
+.litdesk-scroll-sm { max-height: 190px; overflow-y: auto; }
+.litdesk-scroll-md { max-height: 360px; overflow-y: auto; }
+.litdesk-cursor-pointer { cursor: pointer; }
+.litdesk-color-input { width: 42px; height: 34px; border: 1px solid var(--ld-border); border-radius: 3px; padding: 2px; cursor: pointer; }
+.litdesk-contrast-preview {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 4px 10px; border-radius: 3px; font-weight: 600;
+    background: var(--ld-accent); color: var(--ld-on-accent);
+}
+.litdesk-contrast-warn { color: #856404; font-weight: 600; }
+.litdesk-admin-foot-ver { text-align: right; font-size: 90%; color: var(--ld-text-muted); margin-top: 12px; }
+.litdesk-print-only { display: none; }
+
+/* Mode Cetak Rekap Laporan (S5-03) */
+@media print {
+    .s-sidebar, .s-header, .s-menu, .nav-sidebar, .menuBox, .litdesk-no-print, .litdesk-header-actions, #litdeskReportingModeBanner, #litdeskAdminAlert {
+        display: none !important;
+    }
+    .litdesk-print-only { display: block !important; }
+    .litdesk-admin-wrap, .litdesk-admin-content { padding: 0 !important; margin: 0 !important; max-width: 100% !important; }
+    .litdesk-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+}

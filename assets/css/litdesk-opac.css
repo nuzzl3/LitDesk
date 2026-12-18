@@ -1,0 +1,381 @@
+/**
+ * LitDesk — Design System Portal Publik OPAC (Token CSS, Mobile-First 360px & WCAG 2.1 AA)
+ *
+ * Copyright (C) 2026 Kamal Abdul Halim
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+:root {
+    --ld-accent: #0f766e;
+    --ld-accent-dark: #115e59;
+    --ld-accent-soft: #ebf5f4;
+    --ld-accent-border: #99f6e4;
+    --ld-on-accent: #ffffff;
+
+    --ld-text: #0f172a;
+    --ld-text-2: #334155;
+    --ld-text-muted: #64748b;
+    --ld-border: #e2e8f0;
+    --ld-border-strong: #cbd5e1;
+    --ld-bg-subtle: #f8fafc;
+    --ld-bg-hover: #f1f5f9;
+    --ld-surface: #ffffff;
+
+    --ld-success: #15803d;
+    --ld-success-bg: #dcfce7;
+    --ld-warn: #b45309;
+    --ld-warn-bg: #fef3c7;
+    --ld-danger: #b91c1c;
+    --ld-danger-bg: #fee2e2;
+    --ld-info: #0369a1;
+    --ld-info-bg: #e0f2fe;
+    --ld-neutral: #475569;
+    --ld-neutral-bg: #f1f5f9;
+
+    --ld-fs-xs: 0.8em;
+    --ld-fs-sm: 0.9em;
+    --ld-fs-md: 1em;
+    --ld-fs-lg: 1.12em;
+    --ld-fs-xl: 1.35em;
+
+    --ld-sp-1: 4px;
+    --ld-sp-2: 8px;
+    --ld-sp-3: 12px;
+    --ld-sp-4: 16px;
+    --ld-sp-5: 24px;
+    --ld-sp-6: 32px;
+
+    --ld-radius-sm: 6px;
+    --ld-radius: 8px;
+    --ld-radius-lg: 12px;
+    --ld-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+#litdeskPortalRoot.litdesk-portal {
+    font-family: inherit;
+    font-size: inherit;
+    color: var(--ld-text-2);
+    max-width: 1120px;
+}
+#litdeskPortalRoot :focus-visible,
+.litdesk-modal :focus-visible {
+    outline: 2px solid var(--ld-accent);
+    outline-offset: 2px;
+}
+#litdeskPortalRoot code {
+    color: var(--ld-text-2);
+    background: var(--ld-bg-hover);
+    padding: 2px 6px;
+    border-radius: var(--ld-radius-sm);
+    font-size: var(--ld-fs-sm);
+    font-weight: 600;
+}
+
+.litdesk-portal-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--ld-sp-3);
+    margin-top: -8px;
+    margin-bottom: var(--ld-sp-4);
+}
+.litdesk-lead-desc {
+    color: var(--ld-text-muted);
+    font-size: var(--ld-fs-md);
+    margin: 0;
+    line-height: 1.5;
+}
+.litdesk-logged-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--ld-sp-2);
+    padding: var(--ld-sp-1) var(--ld-sp-3);
+    border-radius: 999px;
+    background: var(--ld-accent-soft);
+    color: var(--ld-text-2);
+    font-size: var(--ld-fs-sm);
+    border: 1px solid var(--ld-border);
+}
+.litdesk-logged-pill a {
+    color: var(--ld-accent);
+    font-weight: 600;
+    text-decoration: none;
+}
+.litdesk-logged-pill a:hover { text-decoration: underline; }
+
+/* Tabs Terpadu (Standar + Alias Lama) */
+.litdesk-tabs,
+.litdesk-utabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--ld-sp-1);
+    border-bottom: 1px solid var(--ld-border);
+    margin-bottom: var(--ld-sp-5);
+}
+.litdesk-tabs__btn,
+.litdesk-utab-btn {
+    border: none;
+    border-bottom: 2.5px solid transparent;
+    margin-bottom: -1px;
+    background: transparent;
+    padding: var(--ld-sp-2) 14px;
+    border-radius: var(--ld-radius-sm) var(--ld-radius-sm) 0 0;
+    font-size: var(--ld-fs-md);
+    font-weight: 600;
+    color: var(--ld-neutral);
+    cursor: pointer;
+    min-height: 44px;
+    transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+.litdesk-tabs__btn:hover,
+.litdesk-utab-btn:hover { color: var(--ld-text); background: var(--ld-bg-hover); }
+.litdesk-tabs__btn.is-active,
+.litdesk-tabs__btn.active,
+.litdesk-utab-btn.is-active,
+.litdesk-utab-btn.active {
+    color: var(--ld-accent);
+    border-bottom-color: var(--ld-accent);
+    background: transparent;
+}
+
+/* Kartu, Pill, Form & Tombol */
+.litdesk-card {
+    border: 1px solid var(--ld-border);
+    border-radius: var(--ld-radius);
+    box-shadow: var(--ld-shadow);
+    margin-bottom: var(--ld-sp-5);
+    background: var(--ld-surface);
+}
+.litdesk-card__head,
+.litdesk-card-head {
+    padding: var(--ld-sp-4) 20px;
+    border-bottom: 1px solid var(--ld-bg-hover);
+    font-weight: 700;
+    font-size: var(--ld-fs-lg);
+    color: var(--ld-text);
+}
+.litdesk-card__body,
+.litdesk-card-body { padding: 20px; }
+
+.litdesk-pill,
+.litdesk-qbadge {
+    display: inline-block;
+    padding: 2px var(--ld-sp-2);
+    border-radius: var(--ld-radius-sm);
+    font-size: var(--ld-fs-xs);
+    font-weight: 600;
+    white-space: nowrap;
+}
+.litdesk-pill--neutral, .litdesk-qbadge-empty { background: var(--ld-neutral-bg); color: var(--ld-neutral); }
+.litdesk-pill--warn, .litdesk-qbadge-warn { background: var(--ld-warn-bg); color: var(--ld-warn); }
+.litdesk-pill--success, .litdesk-qbadge-ok { background: var(--ld-success-bg); color: var(--ld-success); }
+.litdesk-pill--info, .litdesk-qbadge-info { background: var(--ld-info-bg); color: var(--ld-info); }
+.litdesk-pill--danger { background: var(--ld-danger-bg); color: var(--ld-danger); }
+.litdesk-pill--accent { background: var(--ld-accent-soft); color: var(--ld-accent); }
+
+.litdesk-portal .form-control,
+.litdesk-modal .form-control {
+    border-radius: var(--ld-radius);
+    border-color: var(--ld-border-strong);
+    font-size: var(--ld-fs-md);
+    color: var(--ld-text);
+}
+.litdesk-portal .form-control::placeholder,
+.litdesk-modal .form-control::placeholder { color: var(--ld-text-muted); }
+.litdesk-portal .form-control:focus,
+.litdesk-modal .form-control:focus {
+    border-color: var(--ld-accent);
+    box-shadow: 0 0 0 3px var(--ld-accent-soft);
+}
+.litdesk-portal input.form-control,
+.litdesk-portal select.form-control,
+.litdesk-modal input.form-control,
+.litdesk-modal select.form-control { height: 40px; }
+.litdesk-portal .btn,
+.litdesk-modal .btn { border-radius: var(--ld-radius); font-weight: 600; }
+
+.litdesk-btn-primary {
+    background-color: var(--ld-accent);
+    border-color: var(--ld-accent);
+    color: var(--ld-on-accent) !important; /* Kontras otomatis WCAG 2.1 */
+    font-weight: 600;
+    min-height: 40px;
+    padding: 0 18px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.litdesk-btn-primary.btn-block { display: flex; width: 100%; }
+.litdesk-btn-primary.btn-sm { min-height: 36px; padding: 0 14px; font-size: var(--ld-fs-sm); }
+.litdesk-btn-primary:hover {
+    background-color: var(--ld-accent-dark);
+    border-color: var(--ld-accent-dark);
+    color: var(--ld-on-accent) !important;
+}
+
+/* Asisten Chat Interaktif */
+.litdesk-pane-narrow { max-width: 720px; }
+.litdesk-pane-chat { max-width: 780px; }
+.litdesk-chat-shell {
+    border: 1px solid var(--ld-border);
+    border-radius: var(--ld-radius-lg);
+    overflow: hidden;
+    background: var(--ld-surface);
+    box-shadow: var(--ld-shadow);
+}
+.litdesk-chat-head {
+    background: linear-gradient(135deg, var(--ld-accent) 0%, var(--ld-accent-dark) 100%);
+    color: var(--ld-on-accent);
+    padding: var(--ld-sp-3) 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--ld-sp-3);
+}
+.litdesk-chat-title { font-size: var(--ld-fs-lg); font-weight: 700; }
+.litdesk-chat-sub { font-size: var(--ld-fs-xs); opacity: 0.92; }
+.litdesk-chat-reset { font-weight: 600; color: var(--ld-accent); }
+.litdesk-chat-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.22);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: var(--ld-fs-sm);
+    flex-shrink: 0;
+}
+.litdesk-chat-messages {
+    background: var(--ld-bg-subtle);
+    padding: var(--ld-sp-4) 18px;
+    min-height: 340px;
+    max-height: 480px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: var(--ld-sp-3);
+}
+.litdesk-msg-row { display: flex; flex-direction: column; max-width: 92%; }
+.litdesk-msg-row.is-bot { align-self: flex-start; width: 100%; max-width: 680px; }
+.litdesk-msg-row.is-user { align-self: flex-end; align-items: flex-end; }
+.litdesk-msg-bubble {
+    padding: var(--ld-sp-3) var(--ld-sp-4);
+    border-radius: var(--ld-radius);
+    font-size: var(--ld-fs-md);
+    line-height: 1.55;
+    white-space: pre-line;
+    word-break: break-word;
+}
+.litdesk-msg-row.is-bot .litdesk-msg-bubble {
+    background: var(--ld-surface);
+    color: var(--ld-text-2);
+    border: 1px solid var(--ld-border);
+    border-top-left-radius: var(--ld-sp-1);
+    box-shadow: var(--ld-shadow);
+}
+.litdesk-msg-row.is-user .litdesk-msg-bubble {
+    background: var(--ld-accent);
+    color: var(--ld-on-accent);
+    border-top-right-radius: var(--ld-sp-1);
+}
+.litdesk-chat-options {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--ld-sp-2);
+    margin-top: var(--ld-sp-2);
+}
+.litdesk-chat-opt-btn {
+    border: 1px solid var(--ld-border-strong);
+    background: var(--ld-surface);
+    color: var(--ld-text-2);
+    padding: var(--ld-sp-2) var(--ld-sp-3);
+    min-height: 44px;
+    border-radius: var(--ld-radius);
+    font-size: var(--ld-fs-sm);
+    font-weight: 600;
+    cursor: pointer;
+    text-align: left;
+    line-height: 1.35;
+    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+.litdesk-chat-opt-btn:hover:not(:disabled) {
+    border-color: var(--ld-accent);
+    background: var(--ld-accent-soft);
+    color: var(--ld-accent);
+}
+.litdesk-chat-opt-btn.is-ticket-cta {
+    border-color: var(--ld-accent);
+    color: var(--ld-accent);
+    background: var(--ld-accent-soft);
+}
+.litdesk-chat-opt-btn.is-ticket-cta:hover:not(:disabled) {
+    background: var(--ld-accent);
+    color: var(--ld-on-accent);
+}
+.litdesk-chat-opt-btn:disabled { opacity: 0.55; cursor: default; }
+
+/* Kartu Topik Riset & Progres Kuota */
+.litdesk-topic-card {
+    border: 1px solid var(--ld-border);
+    border-radius: var(--ld-radius);
+    padding: var(--ld-sp-3) var(--ld-sp-4);
+    margin-bottom: var(--ld-sp-3);
+    background: var(--ld-surface);
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.litdesk-topic-card:hover { border-color: var(--ld-accent); background: var(--ld-bg-subtle); }
+.litdesk-topic-card.is-selected { border-color: var(--ld-accent); background: var(--ld-accent-soft); }
+.litdesk-topic-head { display: flex; justify-content: space-between; align-items: center; gap: var(--ld-sp-2); flex-wrap: wrap; }
+.litdesk-topic-name { font-size: var(--ld-fs-md); font-weight: 600; color: var(--ld-text); }
+.litdesk-topic-bar-row { display: flex; align-items: center; gap: var(--ld-sp-3); margin-top: var(--ld-sp-2); }
+.litdesk-progress { flex: 1 1 auto; height: 6px; border-radius: 999px; background: var(--ld-border); overflow: hidden; }
+.litdesk-progress__bar,
+.litdesk-progress-bar { height: 100%; border-radius: 999px; transition: width 0.3s ease; }
+.litdesk-progress__bar--warn, .litdesk-bar-warn { background: var(--ld-warn); }
+.litdesk-progress__bar--success, .litdesk-bar-ok { background: var(--ld-success); }
+.litdesk-progress__bar--info, .litdesk-bar-info { background: var(--ld-info); }
+.litdesk-progress__bar--neutral, .litdesk-bar-empty { background: var(--ld-border-strong); }
+.litdesk-pdf-mini { font-size: var(--ld-fs-sm); font-weight: 600; color: var(--ld-accent) !important; text-decoration: none !important; white-space: nowrap; }
+.litdesk-pdf-mini:hover { text-decoration: underline !important; }
+.litdesk-topic-details { display: none; margin-top: var(--ld-sp-3); padding-top: var(--ld-sp-3); border-top: 1px solid var(--ld-border); font-size: var(--ld-fs-sm); color: var(--ld-neutral); line-height: 1.5; }
+.litdesk-topic-card.is-selected .litdesk-topic-details { display: block; }
+.litdesk-sticky-panel { position: sticky; top: 20px; }
+.litdesk-selected-summary { background: var(--ld-accent-soft); border: 1px solid var(--ld-border); border-radius: var(--ld-radius); padding: var(--ld-sp-3) var(--ld-sp-4); margin-bottom: var(--ld-sp-4); font-size: var(--ld-fs-sm); }
+
+/* Agenda Literasi, Sukses Tiket, Paginasi & Modal */
+.litdesk-agenda-row { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--ld-sp-3); padding: var(--ld-sp-4) 20px; border-bottom: 1px solid var(--ld-bg-hover); }
+.litdesk-agenda-row:last-child { border-bottom: none; }
+.litdesk-agenda-main { flex: 1 1 280px; }
+.litdesk-agenda-title { font-size: var(--ld-fs-lg); font-weight: 700; color: var(--ld-text); }
+.litdesk-agenda-date { display: inline-block; padding: 2px var(--ld-sp-2); border-radius: var(--ld-radius-sm); font-size: var(--ld-fs-xs); font-weight: 600; background: var(--ld-accent-soft); color: var(--ld-accent); }
+.litdesk-er-card { border: 1px solid var(--ld-border); border-radius: var(--ld-radius); padding: var(--ld-sp-4); height: 100%; background: var(--ld-surface); }
+.litdesk-er-title { font-size: var(--ld-fs-md); font-weight: 700; color: var(--ld-text); }
+.litdesk-verified-box { background: var(--ld-success-bg); border: 1px solid var(--ld-border); border-radius: var(--ld-radius); padding: var(--ld-sp-3) var(--ld-sp-4); margin-bottom: var(--ld-sp-4); }
+.litdesk-ticket-success-card { background: var(--ld-accent-soft); border: 1px solid var(--ld-accent); border-radius: var(--ld-radius); padding: var(--ld-sp-4) 18px; margin-bottom: var(--ld-sp-4); }
+.litdesk-ticket-code-accent { font-size: var(--ld-fs-lg); color: var(--ld-accent); }
+.litdesk-access-code-box {
+    font-size: var(--ld-fs-lg); font-weight: 700; letter-spacing: 2px;
+    padding: 2px var(--ld-sp-2); background: var(--ld-surface);
+    border: 1px dashed var(--ld-accent); border-radius: var(--ld-radius-sm); color: var(--ld-accent);
+}
+.litdesk-pagination-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: var(--ld-sp-2); padding: var(--ld-sp-3) 20px; border-top: 1px solid var(--ld-bg-hover); font-size: var(--ld-fs-sm); color: var(--ld-text-muted); }
+.litdesk-pagination-bar .page-item.active .page-link { background-color: var(--ld-accent); border-color: var(--ld-accent); color: var(--ld-on-accent); }
+.litdesk-pagination-bar .page-link { color: var(--ld-text-2); font-size: var(--ld-fs-sm); }
+.litdesk-gap-sm { gap: var(--ld-sp-2); }
+.litdesk-preline { white-space: pre-line; }
+
+.litdesk-modal .modal-content { border: none; border-radius: var(--ld-radius-lg); box-shadow: 0 20px 40px rgba(15, 23, 42, 0.18); }
+.litdesk-modal .modal-header { border-bottom: 1px solid var(--ld-bg-hover); padding: var(--ld-sp-4) 22px; }
+.litdesk-modal .modal-title { font-size: var(--ld-fs-lg); font-weight: 700; color: var(--ld-text); }
+.litdesk-modal .modal-body { padding: 18px 22px; }
+
+@media (max-width: 575.98px) {
+    .litdesk-chat-options { grid-template-columns: 1fr; }
+    .litdesk-card__body, .litdesk-card-body { padding: var(--ld-sp-4); }
+    .litdesk-agenda-row { padding: var(--ld-sp-3) var(--ld-sp-4); }
+    .litdesk-btn-primary { min-height: 44px; }
+}

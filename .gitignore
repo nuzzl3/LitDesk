@@ -1,0 +1,25 @@
+# LitDesk — .gitignore (repo plugin: src/litdesk/)
+
+# Paket rilis & arsip sementara
+*.zip
+*.tar.gz
+
+# Konfigurasi lokal & kredensial
+.env
+.env.*
+
+# File log, cache, dan cadangan sementara
+*.log
+*.cache
+*.tmp
+*.bak
+*.orig
+
+# File sistem OS & editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
